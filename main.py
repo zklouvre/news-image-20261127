@@ -380,7 +380,7 @@ def scene_drone(draw, x, y, w, h):
 def scene_storm(draw, x, y, w, h):
     """Thanksgiving storm: black clouds, rain, dark house, snapped line."""
     dusk(draw, x, y, w, h)
-    for cx, cy, r in [(40, 16, 34), (120, 8, 44), (210, 18, 38), (290, 12, 30)]:
+    for cx, cy, r in [(40, 22, 34), (120, 26, 44), (210, 24, 38), (290, 20, 30)]:
         draw.ellipse([x + cx - r, y + cy - r // 2, x + cx + r, y + cy + r // 2],
                      fill=(22, 24, 44))
     for i in range(26):
@@ -576,7 +576,7 @@ def render():
     hline(draw, 200)
 
     # ---- region bar ----------------------------------------------------
-    ry, rh = 206, 16
+    ry, rh = 204, 16
     total = sum(c for _, _, c, _ in REGIONS)
     bx = 20
     bar_w = 984
@@ -590,7 +590,7 @@ def render():
                       font=cf, fill=WHITE)
         bx += seg_w
     legend = "  •  ".join("%s %d" % (n, c) for n, _, c, _ in REGIONS)
-    center(draw, 226, legend, font(SANS, 8), GREY)
+    center(draw, 224, legend, font(SANS, 8), GREY)
 
     # ---- three leads ---------------------------------------------------
     ly, lh, lw, gap = 240, 208, 322, 9
